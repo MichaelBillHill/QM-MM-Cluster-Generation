@@ -81,4 +81,8 @@ The SKZCAM procedure for systematically selecting QM regions is introduced and v
 
 Shi, O., et al. "General embedded cluster protocol for accurate modeling of oxygen vacancies in metal-oxides." The Journal of Chemical Physics (2022).
 
+## Acknowledgements
 
+This library was developed while conducting research under the supervision of Profs. Robert Baker and Alexander Sokolov at The Ohio State University.
+
+[Add AI use acknowledgement]
