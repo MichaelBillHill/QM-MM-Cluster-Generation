@@ -2,7 +2,7 @@
 
 A lightweight, object-oriented Python library for generating, partitioning, and analyzing embedded cluster models from crystalline unit cells. 
 
-This tool is designed for computational materials chemistry (e.g., QM/MM methodologies). It automates the extraction of Quantum Mechanical (QM) regions according to the SKZCAM protocol, Effective Core Potential (ECP) shells, and Point Charge (PC) embedding fields.
+This tool is designed for computational materials chemistry (e.g. QM/MM methodologies). It automates the extraction of Quantum Mechanical (QM) regions according to the SKZCAM protocol, boundary (ECP) regions, and Point Charge (PC) regions.
 
 ## Features
 
@@ -30,6 +30,7 @@ Here is a minimal example generating a QM region with 19 copper atoms and placin
 
 from embedding import Material, Atom, make_qm_SKZCAM, partition
 
+```
 # 1. Define the crystal structure (Absolute Cartesian coordinates in Angstroms) for cuprous oxide
 unitcell = [
         Atom('Cu', (1.06167483, 1.06167483, 3.18502449)), 
@@ -65,7 +66,7 @@ final_cluster, qm_charge = partition(
 
 # 4. Save to disk for visualization
 final_cluster.to_xyz('Cu2O_Partitioned.xyz', highlight=True)
-
+```
 
 ## Notes
 
@@ -77,6 +78,7 @@ final_cluster.to_xyz('Cu2O_Partitioned.xyz', highlight=True)
 ## References
 
 The SKZCAM procedure for systematically selecting QM regions is introduced and validated in:
+
 Shi, O., et al. "General embedded cluster protocol for accurate modeling of oxygen vacancies in metal-oxides." The Journal of Chemical Physics (2022).
 
 
