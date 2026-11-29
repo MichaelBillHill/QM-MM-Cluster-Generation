@@ -28,9 +28,9 @@ pip install scipy
 
 Here is a minimal example generating a QM region with 19 copper atoms and placing it within a larger cluster including ECP and PC regions.
 
+```
 from embedding import Material, Atom, make_qm_SKZCAM, partition
 
-```
 # 1. Define the crystal structure (Absolute Cartesian coordinates in Angstroms) for cuprous oxide
 unitcell = [
         Atom('Cu', (1.06167483, 1.06167483, 3.18502449)), 
