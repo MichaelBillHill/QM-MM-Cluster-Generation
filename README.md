@@ -85,4 +85,4 @@ Shi, O., et al. "General embedded cluster protocol for accurate modeling of oxyg
 
 This library was developed while conducting research under the supervision of Profs. Robert Baker and Alexander Sokolov at The Ohio State University.
 
-All physical models, cluster construction algorithms, and validation benchmarks were designed and verified by the author. Large language models (LLMs) were used to assist in refactoring the codebase into an object-oriented architecture and drafting Markdown documentation.
+All cluster construction algorithms and validation benchmarks were designed and verified by the author. Large language models (LLMs) were used to assist in refactoring the codebase into an object-oriented architecture and drafting Markdown documentation.
