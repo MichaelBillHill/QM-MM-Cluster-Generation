@@ -70,7 +70,7 @@ final_cluster.to_xyz('Cu2O_Partitioned.xyz', highlight=True)
 
 ## Notes
 
-* **Binary Materials Only:** Some functionality, such as automatic PC region termination logic (capping dangling bonds) and coordination boundary scaling, currently rely on a single universal bond_length defined in the Material class. It is robust only for binary materials. That is, materials with a single bond type. Purely geometric functions (get_sphere, make_supercell) remain safe for all materials.
+* **Binary Materials Only:** Some functionality, such as automatic PC region termination logic (capping dangling bonds) and coordination boundary scaling, currently relies on a single universal bond_length defined in the Material class. It is robust only for binary materials. That is, materials with a single bond type. Purely geometric functions (get_sphere, make_supercell) remain safe for all materials.
 * **Units:** All spatial measurements (lattice constants, bond lengths, radii, and coordinates) are strictly evaluated in Angstroms (Å). Charges are in elementary charge units (e).
 * **Coordinate Space:** The Material.unitcell definition requires absolute Cartesian coordinates, not fractional/crystal coordinates.
 * The ‘tol’ (tolerance) attribute for a Material instance is used for resolving internal geometric ambiguities. An independent ‘tol’ parameter is passed to functions concerned with macroscopic cluster construction (e.g. defining spherical boundary limits).
@@ -85,4 +85,4 @@ Shi, O., et al. "General embedded cluster protocol for accurate modeling of oxyg
 
 This library was developed while conducting research under the supervision of Profs. Robert Baker and Alexander Sokolov at The Ohio State University.
 
-[Add AI use acknowledgement]
+All physical models, cluster construction algorithms, and validation benchmarks were designed and verified by the author. Large language models (LLMs) were used to assist in refactoring the codebase into an object-oriented architecture and drafting Markdown documentation.
